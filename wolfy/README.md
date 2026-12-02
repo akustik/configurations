@@ -1,0 +1,1 @@
+Install docker desktop with WSL 2 backend. Run wsl, build the docker container and run the commands.
